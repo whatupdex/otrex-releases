@@ -1,3 +1,13 @@
 {
-  "schemaVersion": 1
+  "schemaVersion": 1,
+  "mac": {
+    "version": "0.9.0-beta.1",
+    "build": 1,
+    "minimumSystemVersion": "14.0",
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.1/oTREX-0.9.0-beta.1.zip",
+    "sha256": "01171ad1fdb9c247276f6e46073a3a93e86ce8e14edc6bf89baf85af4ff9e531",
+    "size": 152683516,
+    "notes": "First beta of oTREX for Mac (Apple Silicon, macOS 14 or later).",
+    "page": "https://whatupdex.com/software/otrex"
+  }
 }
