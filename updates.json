@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "mac": {
-    "version": "0.9.0-beta.1",
-    "build": 1,
+    "version": "0.9.0-beta.02",
+    "build": 2,
     "minimumSystemVersion": "14.0",
-    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.1/oTREX-0.9.0-beta.1.zip",
-    "sha256": "01171ad1fdb9c247276f6e46073a3a93e86ce8e14edc6bf89baf85af4ff9e531",
-    "size": 152683516,
-    "notes": "First beta of oTREX for Mac (Apple Silicon, macOS 14 or later).",
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.02/oTREX-0.9.0-beta.02.zip",
+    "sha256": "0e7de3ddb6fc8204a7ea7e05702ea96209e60dd8f3548c997570b6e128d4304b",
+    "size": 152715510,
+    "notes": "Report a Problem can now send reports straight to the developer. Relink Media can search a folder for missing recordings. Words the speech model probably invented are dimmed (View > Dim Unsure Words). Long file names are shortened, and speakers from Zencastr-style files get the person's name.",
     "page": "https://whatupdex.com/software/otrex"
   }
 }
