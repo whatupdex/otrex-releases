@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "mac": {
-    "version": "0.9.0-beta.02",
-    "build": 2,
+    "version": "0.9.0-beta.03",
+    "build": 3,
     "minimumSystemVersion": "14.0",
-    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.02/oTREX-0.9.0-beta.02.zip",
-    "sha256": "0e7de3ddb6fc8204a7ea7e05702ea96209e60dd8f3548c997570b6e128d4304b",
-    "size": 152715510,
-    "notes": "Report a Problem can now send reports straight to the developer. Relink Media can search a folder for missing recordings. Words the speech model probably invented are dimmed (View > Dim Unsure Words). Long file names are shortened, and speakers from Zencastr-style files get the person's name.",
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.03/oTREX-0.9.0-beta.03.zip",
+    "sha256": "d6af5184932d5e0a07b211f0396ce221c5a12b3fa3410254a8419929ddbd9536",
+    "size": 152735169,
+    "notes": "- Who's talking? After transcribing, oTREX plays a few seconds of each speaker, with the video, so you can name them. Click \"Same person as\" to merge a repeat speaker.\n- Edit Speakers is cleaner, with Listen and Name at the top. You can also open it from a Paper Edit's speaker menu.\n- New Options setting: Interface Text Size. Text is a little larger overall.\n- Clear messages when the disk is too full to play a project, or when its recordings are offline.",
     "page": "https://whatupdex.com/software/otrex"
   }
 }
