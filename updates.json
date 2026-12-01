@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "mac": {
-    "version": "0.9.0-beta.04",
-    "build": 4,
+    "version": "0.9.0-beta.05",
+    "build": 5,
     "minimumSystemVersion": "14.0",
-    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.04/oTREX-0.9.0-beta.04.zip",
-    "sha256": "5595612998a68bfa44815fb3861212110cb9652e651b378cfeb7b1cb8d67cfd7",
-    "size": 152700664,
-    "notes": "- Transcription now works on macOS 14 Sonoma.\n- A \"Thank you\" that Whisper makes up during silence or music is now greyed out as unsure, so it's easy to spot and delete.\n- Terms of Use are now in About oTREX.\n- Help pages use the oTREX name throughout.",
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.05/oTREX-0.9.0-beta.05.zip",
+    "sha256": "c64cafa25e598ac9e0d1825bdcdbbb822f9c36108bc8df5135d7de4649b253e2",
+    "size": 152700538,
+    "notes": "- Paper Edit: muted blocks show a crossed-out speaker on their label. Click it to unmute.\n- Paper Edit: clicking a speaker label no longer highlights the whole block, and the first click always mutes the right block.\n- Speaker labels are rounded rectangles instead of pills, so they're easier to click.\n- Unsure words are greyed in the text only. A pale speaker label now always means muted audio.\n- View: Show Speaker Icons is gone, and Show File Labels moved in with the other checkboxes.\n- Home: you can scroll the recent projects from anywhere in the window, and a fade shows when there's more below.",
     "page": "https://whatupdex.com/software/otrex"
   }
 }
