@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "mac": {
-    "version": "0.9.0-beta.03",
-    "build": 3,
+    "version": "0.9.0-beta.04",
+    "build": 4,
     "minimumSystemVersion": "14.0",
-    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.03/oTREX-0.9.0-beta.03.zip",
-    "sha256": "d6af5184932d5e0a07b211f0396ce221c5a12b3fa3410254a8419929ddbd9536",
-    "size": 152735169,
-    "notes": "- Who's talking? After transcribing, oTREX plays a few seconds of each speaker, with the video, so you can name them. Click \"Same person as\" to merge a repeat speaker.\n- Edit Speakers is cleaner, with Listen and Name at the top. You can also open it from a Paper Edit's speaker menu.\n- New Options setting: Interface Text Size. Text is a little larger overall.\n- Clear messages when the disk is too full to play a project, or when its recordings are offline.",
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.04/oTREX-0.9.0-beta.04.zip",
+    "sha256": "5595612998a68bfa44815fb3861212110cb9652e651b378cfeb7b1cb8d67cfd7",
+    "size": 152700664,
+    "notes": "- Transcription now works on macOS 14 Sonoma.\n- A \"Thank you\" that Whisper makes up during silence or music is now greyed out as unsure, so it's easy to spot and delete.\n- Terms of Use are now in About oTREX.\n- Help pages use the oTREX name throughout.",
     "page": "https://whatupdex.com/software/otrex"
   }
 }
