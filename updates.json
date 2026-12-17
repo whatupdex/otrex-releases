@@ -9,5 +9,13 @@
     "size": 153133058,
     "notes": "- oTREX now runs on Windows. Download oTREX-Windows.zip, unzip it, and open oTREX.exe. The speech model downloads the first time you transcribe.\n- The tour points the way: a pulsing ring and a green arrow show which control to use next.\n- The tour turns on the controls it teaches, so nothing it points at is hidden. You can turn them off again in View.\n- The tour notices each thing you do right away, cheers you on, and ends by showing where to find Report a Problem.\n- The tour's sample now says oTREX the right way.\n- Show Long Silences is now a switch in the View menu, so it works on Windows too.\n- Report a Problem no longer includes project, file or sheet names in a standard report.\n- The speech model download offer is now one short sentence.",
     "page": "https://whatupdex.com/software/otrex"
+  },
+  "windows": {
+    "version": "0.9.0-beta.06",
+    "build": 7,
+    "url": "https://github.com/whatupdex/otrex-releases/releases/download/v0.9.0-beta.06/oTREX-0.9.0-beta.06-Windows.zip",
+    "sha256": "7fb028cbe0ec16649da07169aa4d09f4ecdc6b8841486609382de74da089bed6",
+    "size": 436329861,
+    "notes": "- oTREX now runs on Windows. Download oTREX-Windows.zip, unzip it, and open oTREX.exe. The speech model downloads the first time you transcribe.\n- The tour points the way: a pulsing ring and a green arrow show which control to use next.\n- The tour turns on the controls it teaches, so nothing it points at is hidden. You can turn them off again in View.\n- The tour notices each thing you do right away, cheers you on, and ends by showing where to find Report a Problem.\n- The tour's sample now says oTREX the right way.\n- Show Long Silences is now a switch in the View menu, so it works on Windows too.\n- Report a Problem no longer includes project, file or sheet names in a standard report.\n- The speech model download offer is now one short sentence."
   }
 }
